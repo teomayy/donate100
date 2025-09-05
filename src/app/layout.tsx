@@ -1,4 +1,5 @@
 import { SITE_NAME } from '@/constants/seo.constants'
+import { TelegramProvider } from '@/features/telegram/TelegramProvider'
 import type { Metadata } from 'next'
 import { Noto_Sans } from 'next/font/google'
 import { Toaster } from 'sonner'
@@ -28,10 +29,12 @@ export default function RootLayout({
 	return (
 		<html lang='en'>
 			<body className={` ${zen.className}`}>
-				<Providers>
-					{children}
-					<Toaster theme='dark' position='top-right' duration={1500} />
-				</Providers>
+				<TelegramProvider>
+					<Providers>
+						{children}
+						<Toaster theme='dark' position='top-right' duration={1500} />
+					</Providers>
+				</TelegramProvider>
 			</body>
 		</html>
 	)
