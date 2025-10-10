@@ -1,4 +1,5 @@
 import { CardPayment } from '@/features/topup/CardPayment'
+import { AppWindowIcon, Clock, Grid, User } from 'lucide-react'
 import Link from 'next/link'
 
 export default function UzcardPage() {
@@ -12,28 +13,28 @@ export function BottomNavLinks() {
 					href='/v1'
 					className='flex flex-col items-center gap-1 text-xs text-white/70'
 				>
-					<IconGrid />
+					<Grid />
 					<span>Home</span>
 				</Link>
 				<Link
 					href='/v1/topup'
 					className='flex flex-col items-center gap-1 text-xs text-emerald-300'
 				>
-					<IconApps />
+					<AppWindowIcon />
 					<span>Wallet</span>
 				</Link>
 				<Link
 					href='/v1/history'
 					className='flex flex-col items-center gap-1 text-xs text-white/70'
 				>
-					<IconClock />
+					<Clock />
 					<span>History</span>
 				</Link>
 				<Link
 					href='/v1/profile'
 					className='flex flex-col items-center gap-1 text-xs text-white/70'
 				>
-					<IconUser />
+					<User />
 					<span>Profile</span>
 				</Link>
 			</div>
